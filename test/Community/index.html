@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand of Hope - NGO</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="We are an NGO focused on helping people">
+    <meta name="author" content="The Grey" />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="asssets/images/favicon (1).ico" type="image/x-icon" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Add Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <!-- FontAwesome -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#374151", // warm brick gray
+              accent: "#e07a5f",
+              light: "#f6eee3", // creamy beige
+              dark: "#2b2b2b",
+            },
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+              serif: ["Syne", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#f2f5fc] text-dark font-sans">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto mt-10 grid md:grid-cols-2 gap-6 items-center px-4">
+  <!-- Team Image -->
+  <img
+    src="asssets/images/team.jpg"
+    alt="Team working together"
+    class="rounded-lg shadow-lg w-full object-cover h-[350px] md:h-[420px]"
+  />
+
+  <!-- Text Content -->
+  <div class="flex flex-col justify-center text-center md:text-left space-y-5">
+    <h2 class="text-5xl font-sans text-gray-700 font-semibold leading-snug">
+      PEACE
+    </h2>
+
+    <p class="text-gray-700 text-lg leading-relaxed">
+      True peace is not just the absence of conflict, it is the presence of
+      fairness, opportunity, and compassion. We work to bring people together,
+      empowering communities through education, healthcare, and sustainable
+      initiatives that nurture both heart and mind. Every helping hand moves us
+      closer to a world where every child can dream freely, every voice is
+      valued, and every person has the chance to build a brighter tomorrow.
+    </p>
+
+    <button
+      class="self-center md:self-start bg-gray-700 text-white font-semibold px-6 py-3 rounded-md hover:bg-gray-800 transition duration-300"
+    >
+      Be a Volunteer
+    </button>
+  </div>
+</section>
+
+
+    <!-- Info Section -->
+    <section
+      class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 mt-14 px-4 text-sm"
+    >
+      <!-- Featured Project -->
+      <div>
+        <h3
+          class="text-xl font-serif font-semibold mb-4 border-b-2 border-primary inline-block text-dark"
+        >
+          Featured Project
+        </h3>
+        <img
+          src="asssets/images/hands.jpg"
+          alt="Project"
+          class="rounded-lg shadow-md mb-3 w-full h-[200px] object-cover"
+        />
+        <p class="leading-relaxed text-gray-700">
+          Our team is dedicated to providing education and shelter for
+          underprivileged children. Together, we make lasting change.
+        </p>
+        <button
+          class="mt-4 bg-primary text-white px-5 py-2 rounded-full hover:bg-[#b84c29] transition"
+        >
+          More
+        </button>
+      </div>
+
+      <!-- News & Events -->
+      <div>
+        <h3
+          class="text-xl font-serif font-semibold mb-4 border-b-2 border-primary inline-block text-dark"
+        >
+          News & Events
+        </h3>
+        <ul class="space-y-4 text-gray-700">
+          <li>
+            <span class="text-primary font-semibold">November 24, 2025</span><br />
+            Launch of our clean water initiative in rural areas.
+          </li>
+          <li>
+            <span class="text-primary font-semibold">October 18, 2025</span><br />
+            Fundraising for community learning centers.
+          </li>
+          <li>
+            <span class="text-primary font-semibold">September 05, 2025</span><br />
+            Volunteers' training program begins.
+          </li>
+        </ul>
+      </div>
+
+      <!-- Program Areas -->
+      <div>
+        <h3
+          class="text-xl font-serif font-semibold mb-4 border-b-2 border-primary inline-block text-dark"
+        >
+          Program Areas
+        </h3>
+        <ul class="list-disc list-inside space-y-2 text-gray-700">
+          <li>Child Welfare</li>
+          <li>Education & Empowerment</li>
+          <li>Health Services</li>
+          <li>Community Development</li>
+          <li>Emergency Relief</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-16 bg-dark text-gray-200 py-12">
+      <div
+        class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8 px-6 text-sm leading-relaxed"
+      >
+        <div>
+          <h4 class="text-lg font-serif font-semibold text-primary mb-3">About</h4>
+          <p>
+            We are a non-profit organization dedicated to spreading hope,
+            opportunity, and positive change through compassion and service.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-lg font-serif font-semibold text-primary mb-3">
+            What We Do
+          </h4>
+          <ul class="space-y-1">
+            <li>Volunteer Programs</li>
+            <li>Charity Events</li>
+            <li>Community Services</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-serif font-semibold text-primary mb-3">
+            Our Goals
+          </h4>
+          <ul class="space-y-1">
+            <li>Empower Communities</li>
+            <li>Promote Equality</li>
+            <li>Build Sustainable Futures</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-serif font-semibold text-primary mb-3">
+            Social Profiles
+          </h4>
+          <div class="flex space-x-4 mt-3 text-lg">
+            <i class="fa-brands fa-facebook hover:text-blue-600"></i>
+            <i class="fa-brands fa-twitter hover:text-blue-300"></i>
+            <i class="fa-brands fa-instagram hover:text-pink-400"></i>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-xs mt-10 text-gray-400">
+        © 2025 Hand of Hope. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- JS for mobile menu -->
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

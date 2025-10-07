@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a test from the grey IT">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>MITE</title>
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Tailwind/styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- favicon -->
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- JS -->
+   <script src="script.js" defer></script>
+   <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+<!-- Font's Awesome Icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+
+</head>
+<body>
+      <!-- ✅ Tailwind Navbar with Dropdowns + Mega Menu -->
+<header class="bg-white shadow z-50 sticky">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center space-x-2">
+        <img src="assets/images/logo.png" alt="Logo" class="p-5">
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-gray-700 text-2xl focus:outline-none">
+        ☰
+      </button>
+
+      <!-- Nav Links -->
+<nav id="menu" class="hidden md:flex space-x-6 font-medium items-center relative">
+  
+  <!-- Home -->
+  <div class="nav-item relative z-50">
+    <a href="index.html" class="flex items-center space-x-1 text-gray-700 hover:text-orange-500">
+      Home <i class="fa fa-angle-down"></i>
+    </a>
+    <div class="dropdown absolute left-0 hidden bg-white shadow-lg mt-2 w-48">
+      <a href="index.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 01</a>
+      <a href="home2.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 02</a>
+      <a href="home3.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 03</a>
+      <a href="home4.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 04</a>
+      <a href="home5.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 05</a>
+      <a href="home6.html" class="block px-4 py-2 hover:bg-gray-100">Homepage 06</a>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="nav-item relative z-50">
+    <a href="#" class="flex items-center space-x-1 text-gray-700 hover:text-orange-500">
+      Features <i class="fa fa-angle-down"></i>
+    </a>
+    <div class="dropdown absolute left-0 hidden bg-white shadow-lg mt-2 w-56">
+      <div class="border-b relative">
+        <a href="category-grid.html" class="flex justify-between px-4 py-2 hover:bg-gray-100">
+          Category Pages <i class="fa fa-angle-right"></i>
+        </a>
+        <div class="sub-dropdown absolute left-full top-0 hidden bg-white w-48 shadow-lg">
+          <a href="category-list.html" class="block px-4 py-2 hover:bg-gray-100">List style</a>
+          <a href="category-grid.html" class="block px-4 py-2 hover:bg-gray-100">Grid style</a>
+          <a href="category-mix.html" class="block px-4 py-2 hover:bg-gray-100">Mix style</a>
+        </div>
+      </div>
+      <div class="border-b relative">
+        <a href="single-post.html" class="flex justify-between px-4 py-2 hover:bg-gray-100">
+          Post Styles <i class="fa fa-angle-right"></i>
+        </a>
+        <div class="sub-dropdown absolute left-full top-0 hidden bg-white w-48 shadow-lg">
+          <a href="single-post.html" class="block px-4 py-2 hover:bg-gray-100">Classic Sidebar</a>
+          <a href="single-post2.html" class="block px-4 py-2 hover:bg-gray-100">Fullwidth Sidebar</a>
+          <a href="single-post3.html" class="block px-4 py-2 hover:bg-gray-100">Alt No Sidebar</a>
+        </div>
+      </div>
+      <a href="about.html" class="block px-4 py-2 hover:bg-gray-100">About</a>
+      <a href="archives.html" class="block px-4 py-2 hover:bg-gray-100">Archive</a>
+      <a href="error-404.html" class="block px-4 py-2 hover:bg-gray-100">Error 404</a>
+    </div>
+  </div>
+
+  <!-- Lifestyle -->
+  <div class="nav-item relative z-50">
+    <a href="category-mix.html" class="text-gray-700 hover:text-orange-500">Lifestyle</a>
+    <div class="dropdown absolute left-0 hidden bg-white shadow-xl mt-2 p-6 space-x-6 w-[700px]">
+      <div class="w-1/5">
+        <img src="upload/blog/c10.jpg" alt="" class="rounded">
+        <h3 class="mt-2 text-sm font-semibold"><a href="single-post.html">Aliquam tincidunt mauris</a></h3>
+        <p class="text-xs text-gray-500">by John Smith • 1d ago</p>
+      </div>
+      <div class="w-1/5">
+        <img src="upload/blog/c11.jpg" alt="" class="rounded">
+        <h3 class="mt-2 text-sm font-semibold"><a href="single-post.html">Cras ornare tristique elit</a></h3>
+        <p class="text-xs text-gray-500">by John Smith • 1d ago</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Travel -->
+  <div class="nav-item relative z-50">
+    <a href="category-grid.html" class="text-gray-700 hover:text-orange-500">Travel</a>
+    <div class="dropdown absolute left-0 hidden bg-white shadow-xl mt-2 p-6 space-x-6 w-[700px]">
+      <div class="w-1/4">
+        <img src="upload/blog/p5.jpg" alt="" class="rounded">
+        <h3 class="mt-2 text-sm font-semibold"><a href="single-post.html">Cras ornare tristique elit</a></h3>
+        <p class="text-xs text-gray-500">by John Smith • 1d ago</p>
+      </div>
+      <div class="w-1/4">
+        <img src="upload/blog/p6.jpg" alt="" class="rounded">
+        <h3 class="mt-2 text-sm font-semibold"><a href="single-post.html">Praesent placerat risus</a></h3>
+        <p class="text-xs text-gray-500">by John Smith • 1d ago</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contacts -->
+  <a href="contact.html" class="text-gray-700 hover:text-orange-500">Contacts</a>
+</nav>
+
+
+      <!-- Search -->
+      <div class="hidden md:block">
+        <button class="text-gray-700 hover:text-orange-500">
+          <i class="fa fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+    <!-- Card Image Section -->
+  <section class="bg-gray-100 flex flex-row justify-center">
+    <div class="container mx-auto px-4">     
+        <div>
+          <div class="flex flex-wrap -mx-4">
+            <div class="w-full px-4 sm:w-1/2 lg:w-1/3">
+                <div class="my-8 relative overflow-hidden">
+                    <img src="assets/images/a1.jpg" alt="woman img" class="w-full h-auto transition-transform duration-[6000ms] ease-in-out hover:scale-110 hover:rotate-[5deg]">
+                    <div class="absolute bottom-0 left-0 right-0 px-6 py-8 text-center">
+                        <a href="#" class="mb-2 inline-block text-white text-[10px] font-normal font-['Roboto'] uppercase px-3.5 py-1 bg-[#e74c3c] tracking-[0.5px] no-underline">Travel</a>
+                        <h2 class="text-[#333] text-2xl font-bold font-['Roboto'] mb-[6px] leading-[30px] block">
+                            <a href="#" class="text-white inline-block no-underline">
+                                Praesent placerat quiseros.
+                            </a>
+                        </h2>
+                      <p class="text-white space-x-2">
+                            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+                            <span>|</span>
+                            <span>3 days ago</span>
+                      </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="w-full px-4 sm:w-1/2 lg:w-1/3">
+                <div class="my-8 relative overflow-hidden">
+                    <img src="assets/images/a2.jpg" alt="woman img" class="w-full h-auto transition-transform duration-[6000ms] ease-in-out hover:scale-110 hover:rotate-[5deg]">
+                    <div class="absolute bottom-0 left-0 right-0 px-6 py-8 text-center">
+                        <a href="#" class="mb-2 inline-block text-white text-[10px] font-normal font-['Roboto'] uppercase px-3.5 py-1 bg-[#e74c3c] tracking-[0.5px] no-underline">Travel</a>
+                        <h2 class="text-[#333] text-2xl font-bold font-['Roboto'] mb-[6px] leading-[30px] block">
+                            <a href="#" class="text-white inline-block no-underline">
+                                Praesent placerat quiseros.
+                            </a>
+                        </h2>
+                      <p class="text-white space-x-2">
+                            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+                            <span>|</span>
+                            <span>3 days ago</span>
+                      </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="w-full px-4 sm:w-1/2 lg:w-1/3">
+                <div class="my-8 relative overflow-hidden">
+                    <img src="assets/images/a3.jpg" alt="woman img" class="w-full h-auto transition-transform duration-[6000ms] ease-in-out hover:scale-110 hover:rotate-[5deg]">
+                    <div class="absolute bottom-0 left-0 right-0 px-6 py-8 text-center">
+                        <a href="#" class="mb-2 inline-block text-white text-[10px] font-normal font-['Roboto'] uppercase px-3.5 py-1 bg-[#e74c3c] tracking-[0.5px] no-underline">Travel</a>
+                        <h2 class="text-[#333] text-2xl font-bold font-['Roboto'] mb-[6px] leading-[30px] block">
+                            <a href="#" class="text-white inline-block no-underline">
+                                Praesent placerat quiseros.
+                            </a>
+                        </h2>
+                      <p class="text-white space-x-2">
+                            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+                            <span>|</span>
+                            <span>3 days ago</span>
+                      </p>
+
+                    </div>
+                </div>
+            </div>
+          </div>  
+        </div>
+    </div>
+  </section>  
+  <!-- Fresh Carousel Section -->
+  <section class="p-[2.8125rem] block">
+  <div class="container mx-auto px-4">
+    <div class="text-center">
+      <h1 class="text-[#333333] text-[18px] font-roboto font-extrabold leading-[32px] mb-[20px]">
+        Fresh Stories
+      </h1>
+    </div>
+
+    <div id="carousel" class="relative w-full overflow-hidden group">
+      <!-- Track -->
+      <div id="carousel-track" class="flex transition-transform duration-700 ease-in-out">
+        <!-- Clone last (p4) -->
+        <div class="w-1/4 p-4 flex-shrink-0 group">
+          <img src="assets/images/p4.jpg"
+               class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2"
+               alt="p4 clone">
+           <a href="#" class="text-[#e74c3c] text-[15px] font-normal font-['Roboto'] uppercase tracking-[0.5px] inline-block no-underline ml-20">
+            FOOD
+           </a>  
+           <h2 class="block mb-3">Aliquam tincidunt mauris eu <span class="ml-16">risus.</span></h2>
+           <p class="text-[#999999] space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+        </div>
+
+        <!-- Real slides -->
+        <div class="w-1/4 p-4 flex-shrink-0 group">
+          <img src="assets/images/p1.jpg"
+               class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2"
+               alt="p1">
+          <a href="#" class="text-[#e74c3c] text-[15px] font-normal font-['Roboto'] uppercase tracking-[0.5px] inline-block no-underline ml-16">
+            LIFESTYLE
+           </a>  
+           <h2 class="block mb-3">Praesent placerat quiseros</h2>
+           <p class="text-[#999999] space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+        </div>
+        <div class="w-1/4 p-4 flex-shrink-0 group">
+          <img src="assets/images/p2.jpg"
+               class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2"
+               alt="p2">
+          <a href="#" class="text-[#e74c3c] text-[15px] font-normal font-['Roboto'] uppercase tracking-[0.5px] inline-block no-underline ml-20">
+            TRAVEL
+           </a>  
+           <h2 class="block mb-3 ml-3">Vestibulum auctor dapibus <span class="ml-16">neque.</span></h2>
+           <p class="text-[#999999] space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+        </div>
+        <div class="w-1/4 p-4 flex-shrink-0 group">
+          <img src="assets/images/p3.jpg"
+               class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2"
+               alt="p3">
+          <a href="#" class="text-[#e74c3c] text-[15px] font-normal font-['Roboto'] uppercase tracking-[0.5px] inline-block no-underline ml-20">
+            TRAVEL
+           </a>  
+           <h2 class="block mb-3 ml-6">Praesent placerat risus <span class="relative left-10">quiseros.</span></h2>
+           <p class="text-[#999999] space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+        </div>
+        <div class="w-1/4 p-4 flex-shrink-0 group">
+          <img src="assets/images/p4.jpg"
+               class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2"
+               alt="p4">
+          <a href="#" class="text-[#e74c3c] text-[15px] font-normal font-['Roboto'] uppercase tracking-[0.5px] inline-block no-underline ml-20">
+            FOOD
+           </a>  
+           <h2 class="block mb-3">Aliquam tincidunt mauris eu <span class="ml-16">risus.</span></h2>
+           <p class="text-[#999999] space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button id="prev"
+              class="absolute left-2 top-[35%] -translate-y-[60%] bg-black bg-opacity-50 text-gray-700 rounded-full shadow p-5 transition hover:bg-orange-500 hover:text-white">
+        ‹
+      </button>
+      <!-- top-[45%], or top-1/2, -translate-y-1/2, or -translate-y-[60%] for both buttons  -->
+      <button id="next"
+              class="absolute right-2 top-[35%] -translate-y-[60%] bg-black bg-opacity-50 text-gray-700 rounded-full shadow p-5 transition hover:bg-orange-500 hover:text-white">
+        ›
+      </button>
+
+      <!-- Dots -->
+      <div class="flex justify-center mt-4 space-x-3">
+      <button class="dot w-3 h-3 rounded-full bg-orange-500" data-index="0"></button>
+      <button class="dot w-3 h-3 rounded-full bg-gray-300" data-index="1"></button>
+      <button class="dot w-3 h-3 rounded-full bg-gray-300" data-index="2"></button>
+      <button class="dot w-3 h-3 rounded-full bg-gray-300" data-index="3"></button>
+    </div>
+    </div>
+    <hr class="mt-12 border-gray-200 border-b">
+  </div>
+</section>
+    <!-- Trending Section -->
+<section class="px-0 py-12 block">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap -mx-4 items-center justify-between">
+      <h1 class="text-gray-900 text-lg font-extrabold leading-8 mb-0">
+        Trending Posts
+      </h1>
+      <nav>
+        <ul class="flex flex-wrap gap-6" id="navLinks">
+          <li>
+            <a href="#all" 
+               class=" uppercase font-semibold tracking-wide border-b-2 transition-colors duration-200 text-[#e74c3c] border-[#e74c3c]">
+              All
+            </a>
+          </li>
+          <li>
+            <a href="#lifestyle" 
+               class=" text-gray-700 uppercase font-semibold tracking-wide border-b-2 border-transparent hover:border-[#e74c3c] hover:text-[#e74c3c] transition-colors duration-200">
+              Lifestyle
+            </a>
+          </li>
+          <li>
+            <a href="#food" 
+               class=" text-gray-700 uppercase font-semibold tracking-wide border-b-2 border-transparent hover:border-[#e74c3c] hover:text-[#e74c3c] transition-colors duration-200">
+              Food
+            </a>
+          </li>
+          <li>
+            <a href="#travel" 
+               class=" text-gray-700 uppercase font-semibold tracking-wide border-b-2 border-transparent hover:border-[#e74c3c] hover:text-[#e74c3c] transition-colors duration-200">
+              Travel
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <!-- end of Trending section -->
+   <!-- Carousel 2 -->
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
+  
+  <!-- Left: Carousel (2/3 width on large screens) -->
+  <div class="lg:col-span-2">
+    <!-- Paste your carousel here -->
+    <div
+      class="relative w-full overflow-hidden rounded-2xl shadow"
+      data-carousel
+      data-autoplay="4000"
+    >
+      <div class="flex transition-transform duration-500" data-carousel-track>
+        <!-- Slide 1 -->
+        <div class="w-full shrink-0 relative">
+          <img src="https://picsum.photos/id/1015/1200/600" class="w-full h-auto block" alt="Slide A">
+          <div class="absolute bottom-9 left-0 right-0 px-6 py-8 text-center">
+            <a href="#" class="mb-2 inline-block text-white text-[10px] uppercase px-3.5 py-1 bg-[#e74c3c]">Travel</a>
+            <h2 class="text-2xl font-bold mb-[6px] leading-[30px]">
+              <a href="#" class="text-white no-underline">Praesent placerat quiseros.</a>
+            </h2>
+            <p class="text-white space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span>
+              <span>|</span>
+              <span>3 days ago</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="w-full shrink-0 relative">
+          <img src="https://picsum.photos/id/1016/1200/600" class="w-full h-auto block" alt="Slide B">
+          <div class="absolute bottom-9 left-0 right-0 px-6 py-8 text-center">
+            <a href="#" class="mb-2 inline-block text-white text-[10px] uppercase px-3.5 py-1 bg-[#e74c3c]">Travel</a>
+            <h2 class="text-2xl font-bold mb-[6px] leading-[30px]">
+              <a href="#" class="text-white no-underline">Dolor sit amet consectetur.</a>
+            </h2>
+            <p class="text-white space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">Jane Doe</span>
+              <span>|</span>
+              <span>5 days ago</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="w-full shrink-0 relative">
+          <img src="https://picsum.photos/id/1018/1200/600" class="w-full h-auto block" alt="Slide C">
+          <div class="absolute bottom-9 left-0 right-0 px-6 py-8 text-center">
+            <a href="#" class="mb-2 inline-block text-white text-[10px] uppercase px-3.5 py-1 bg-[#e74c3c]">Food</a>
+            <h2 class="text-2xl font-bold mb-[6px] leading-[30px]">
+              <a href="#" class="text-white no-underline">Adipisicing elit sed do.</a>
+            </h2>
+            <p class="text-white space-x-2">
+              <span class="hover:text-orange-500 hover:underline cursor-pointer">John Smith</span>
+              <span>|</span>
+              <span>1 week ago</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicators -->
+      <div class="absolute top-3 right-3 flex gap-2" data-carousel-indicators></div>
+    </div>
+  </div>
+
+  <!-- Right: Blog list (1/3 width on large screens) -->
+  <div class="space-y-6">
+    <!-- Blog Item -->
+    <div class="flex items-center gap-4">
+      <img src="https://picsum.photos/id/1020/120/90" class="rounded-lg w-28 h-20 object-cover" alt="thumb">
+      <div>
+        <a href="#" class="text-xs uppercase text-red-500">Lifestyle</a>
+        <h3 class="font-bold text-gray-800 leading-snug">
+          <a href="#" class="hover:text-red-500">10 Tips for a Balanced Life</a>
+        </h3>
+        <p class="text-gray-500 text-sm">by Anna • 2 days ago</p>
+      </div>
+    </div>
+
+    <!-- Blog Item -->
+    <div class="flex items-center gap-4">
+      <img src="https://picsum.photos/id/1025/120/90" class="rounded-lg w-28 h-20 object-cover" alt="thumb">
+      <div>
+        <a href="#" class="text-xs uppercase text-blue-500">Travel</a>
+        <h3 class="font-bold text-gray-800 leading-snug">
+          <a href="#" class="hover:text-red-500">Exploring the Alps</a>
+        </h3>
+        <p class="text-gray-500 text-sm">by Mark • 4 days ago</p>
+      </div>
+    </div>
+
+    <!-- Blog Item -->
+    <div class="flex items-center gap-4">
+      <img src="https://picsum.photos/id/1035/120/90" class="rounded-lg w-28 h-20 object-cover" alt="thumb">
+      <div>
+        <a href="#" class="text-xs uppercase text-green-500">Food</a>
+        <h3 class="font-bold text-gray-800 leading-snug">
+          <a href="#" class="hover:text-red-500">Healthy Smoothie Recipes</a>
+        </h3>
+        <p class="text-gray-500 text-sm">by Emma • 1 week ago</p>
+      </div>
+    </div>
+  </div>
+  
+
+</div>
+
+</section>
+<!-- Subscribe Section -->
+ <section class="pb-14">
+  <div class="container mx-auto px-4">
+    <div class="bg-[#111] bg-[url('./assets/images/ban1@2x.jpg')] bg-center bg-no-repeat bg-cover text-center pt-10 pr-7 pb-2.5 pl-7">
+      <div class="mb-5">
+        <h2 class="mb-1 text-base font-bold text-[#333] font-roboto leading-7">Join Our Newsletter</h2>
+        <p class="text-[#999] text-4 font-roboto font-normal leading-6 mb-2.5">Sign up for our free newsletter to receive the latest news. Don't worry we won't do spam.</p>
+      </div>
+      <form action="" method="post">
+        <input 
+          type="text" 
+          class="w-[400px] max-w-full px-5 py-3.5 bg-white border border-[#eee] rounded-none mb-7.5 text-[#999] text-3.5 font-roboto font-normal outline-none"
+          placeholder="Enter Your Email Address"
+        />
+        <button 
+           class="bg-[#e74c3c] w-[170px] text-white text-3.5 font-roboto font-normal uppercase border border-[#e74c3c] rounded-none px-2.5 py-3.5 -ml-1.5 cursor-pointer transition-all duration-200 ease-in-out mb-3"
+           type="submit"
+        >
+           Subscribe
+        </button>
+      </form>
+    </div>
+  </div>
+ </section>
+
+ <!-- Fresh Carousel Section(Video) -->
+  <section class="p-10 block bg-[#111] bg-[url('./assets/images/ban2.jpg')]">
+  <div class="container mx-auto px-4">
+    <div class="text-center">
+      <h1 class="text-white text-lg md:text-xl font-roboto font-extrabold leading-8 mb-6">
+        Popular Video
+      </h1>
+    </div>
+
+    <div id="video-carousel" class="relative w-full overflow-hidden group">
+      <!-- Inner wrapper -->
+      <div id="video-carousel-inner" class="flex transition-transform duration-700 ease-in-out">
+        
+        <!-- Items -->
+        <div class="video-item w-full sm:w-1/2 lg:w-1/4 p-4 flex-shrink-0 group">
+          <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">
+            <video autoplay muted loop playsinline 
+              poster="assets/video/v1.jpg"
+              class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2">
+              <source src="assets/videos/v1.mp4" type="video/mp4">
+            </video>
+          </a>
+          <a href="#" class="text-red-500 text-sm uppercase tracking-wide inline-block mt-2 ml-4">Lifestyle</a>
+          <h2 class="block mb-2 ml-4">Praesent placerat quiseros</h2>
+          <p class="text-gray-400 ml-4">
+            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span> | 3 days ago
+          </p>
+        </div>
+
+        <div class="video-item w-full sm:w-1/2 lg:w-1/4 p-4 flex-shrink-0 group">
+          <a href="https://www.youtube.com/watch?v=9bZkp7q19f0" target="_blank">
+            <video autoplay muted loop playsinline 
+              poster="assets/video/v2.jpg"
+              class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2">
+              <source src="assets/videos/v2.mp4" type="video/mp4">
+            </video>
+          </a>
+          <a href="#" class="text-red-500 text-sm uppercase tracking-wide inline-block mt-2 ml-4">Travel</a>
+          <h2 class="block mb-2 ml-4">Vestibulum auctor dapibus</h2>
+          <p class="text-gray-400 ml-4">
+            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span> | 3 days ago
+          </p>
+        </div>
+
+        <div class="video-item w-full sm:w-1/2 lg:w-1/4 p-4 flex-shrink-0 group">
+          <a href="https://www.youtube.com/watch?v=3JZ_D3ELwOQ" target="_blank">
+            <video autoplay muted loop playsinline 
+              poster="assets/video/v3.jpg"
+              class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2">
+              <source src="assets/videos/v3.mp4" type="video/mp4">
+            </video>
+          </a>
+          <a href="#" class="text-red-500 text-sm uppercase tracking-wide inline-block mt-2 ml-4">Food</a>
+          <h2 class="block mb-2 ml-4">Aliquam tincidunt mauris</h2>
+          <p class="text-gray-400 ml-4">
+            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span> | 3 days ago
+          </p>
+        </div>
+
+        <div class="video-item w-full sm:w-1/2 lg:w-1/4 p-4 flex-shrink-0 group">
+          <a href="https://www.youtube.com/watch?v=oHg5SJYRHA0" target="_blank">
+            <video autoplay muted loop playsinline 
+              poster="assets/video/v1.jpg"
+              class="w-full h-64 object-cover rounded-lg shadow transform transition duration-500 hover:scale-110 hover:-rotate-2">
+              <source src="assets/videos/v4.mp4" type="video/mp4">
+            </video>
+          </a>
+          <a href="#" class="text-red-500 text-sm uppercase tracking-wide inline-block mt-2 ml-4">Travel</a>
+          <h2 class="block mb-2 ml-4">Praesent placerat risus</h2>
+          <p class="text-gray-400 ml-4">
+            <span class="hover:text-orange-500 hover:underline cursor-pointer">Stan Enemy</span> | 3 days ago
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button id="video-prev"
+        class="absolute left-2 top-[35%] -translate-y-[60%] bg-black bg-opacity-50 text-gray-700 rounded-full shadow p-5 transition hover:bg-orange-500 hover:text-white">
+        ‹
+      </button>
+      <button id="video-next"
+        class="absolute right-2 top-[35%] -translate-y-[60%] bg-black bg-opacity-50 text-gray-700 rounded-full shadow p-5 transition hover:bg-orange-500 hover:text-white">
+        ›
+      </button>
+
+      <!-- Markers -->
+      <div class="flex justify-center mt-4 space-x-2" id="video-markers"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+  
+</script>
+
+<!-- Video Section End -->
+<!-- blog section 
+			================================================== -->
+		<!-- Blog Section -->
+<section class="py-12">
+  <div class="max-w-7xl mx-auto px-4 lg:px-8">
+    <div class="flex flex-col lg:flex-row gap-8">
+      
+      <!-- Left Column (Posts) -->
+      <div class="w-full lg:w-2/3">
+        <div>
+          <div class="mb-6">
+            <h1 class="text-3xl font-bold">Latest Posts</h1>
+          </div>
+          
+          <!-- Posts Grid -->
+          <div class="grid md:grid-cols-2 gap-6">
+            
+            <!-- Single Post -->
+            <div class="bg-white shadow rounded overflow-hidden">
+              <img src="assets/images/m1.jpg" alt="" class="w-full h-52 object-cover">
+              <div class="p-4">
+                <a href="#" class="text-sm text-red-600 uppercase font-semibold">Food</a>
+                <h2 class="mt-2 text-xl font-semibold">
+                  <a href="single-post.html" class="hover:text-red-600">Nullam malesuada eratut turpis.</a>
+                </h2>
+                <ul class="flex flex-wrap gap-4 text-gray-500 text-sm mt-2">
+                  <li>3 days ago <span>|</span></li>
+                  <li><a href="#" class="hover:underline">3 comments <span>|</span></a></li>
+                  <li>by <a href="#" class="hover:underline">John Smith</a></li>
+                </ul>
+                <p class="mt-3 text-gray-600 text-sm">Praesent dapibus, neque id cursus faucibus, tortor neque egestas auguae...</p>
+              </div>
+            </div>
+            
+            <!-- Another Post -->
+            <div class="bg-white shadow rounded overflow-hidden">
+              <img src="assets/images/m2.jpg" alt="" class="w-full h-52 object-cover">
+              <div class="p-4">
+                <a href="#" class="text-sm text-red-600 uppercase font-semibold">Travel</a>
+                <h2 class="mt-2 text-xl font-semibold">
+                  <a href="single-post.html" class="hover:text-red-600">Morbi in sem quisdui placerat ornare.</a>
+                </h2>
+                <ul class="flex flex-wrap gap-4 text-gray-500 text-sm mt-2">
+                  <li>3 days ago <span>|</span></li>
+                  <li><a href="#" class="hover:underline">3 comments <span>|</span></a></li>
+                  <li>by <a href="#" class="hover:underline">John Smith</a></li>
+                </ul>
+                <p class="mt-3 text-gray-600 text-sm">Praesent dapibus, neque id cursus faucibus, tortor neque egestas auguae...</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          <!-- Load More Button -->
+          <div class="mt-8 text-center">
+            <a href="#" class="px-6 py-3 bg-white text-red-600 border-2 rounded hover:bg-red-600 hover:text-white">Load More</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Column (Sidebar) -->
+      <div class="w-full lg:w-1/3">
+        <div class="space-y-8">
+          
+          <!-- Social Widget -->
+<div>
+  <h2 class="text-2xl font-bold mb-4">Social</h2>
+  <ul class="space-y-3">
+    <li>
+      <a href="#" class="flex items-center justify-between bg-gray-100 p-3 rounded hover:bg-red-500">
+        <span><i class="fa-brands fa-facebook mr-2 hover:text-blue-500"></i> Facebook</span>
+        <span class="text-gray-600">25k likes</span>
+      </a>
+    </li>
+    <li>
+      <a href="#" class="flex items-center justify-between bg-gray-100 p-3 rounded hover:bg-red-500">
+        <span><i class="fa-brands fa-twitter mr-2 hover:text-blue-400"></i> Twitter</span>
+        <span class="text-gray-600">31k followers</span>
+      </a>
+    </li>
+    <li>
+      <a href="#" class="flex items-center justify-between bg-gray-100 p-3 rounded hover:bg-red-500">
+        <span><i class="fa-brands fa-instagram mr-2 hover:text-pink-500"></i> Instagram</span>
+        <span class="text-gray-600">31k followers</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+
+          <!-- Featured Carousel -->
+          <div>
+            <h2 class="text-2xl font-bold mb-4">Featured</h2>
+            <div class="swiper mySwiper relative rounded overflow-hidden shadow group">
+              <div class="swiper-wrapper">
+                
+                <!-- Slide 1 -->
+                <div class="swiper-slide relative">
+                  <img src="assets/images/m6.jpg" class="w-full h-52 object-cover" alt="">
+                  <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-end p-4 text-white">
+                    <a href="#" class="text-sm text-red-500 uppercase">Travel</a>
+                    <h2 class="text-lg font-semibold"><a href="single-post.html">Morbi in sem quidui placerat ornare.</a></h2>
+                    <ul class="flex gap-4 text-sm text-gray-200 mt-2 ">
+                      <li><a href="#" class="hover:text-red-500">3 comments <span class="ml-2">|</span></a></li>
+                      <li>3 days ago</li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="swiper-slide relative">
+                  <img src="assets/images/m7.jpg" class="w-full h-52 object-cover" alt="">
+                  <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-end p-4 text-white">
+                    <a href="#" class="text-sm text-red-500 uppercase">Travel</a>
+                    <h2 class="text-lg font-semibold"><a href="single-post.html">Integer vitae libero ac risus egestas.</a></h2>
+                    <ul class="flex gap-4 text-sm text-gray-200 mt-2">
+                      <li><a href="#">3 comments <span class="ml-2">|</span></a></li>
+                      <li>3 days ago</li>
+                    </ul>
+                  </div>
+                </div>
+                
+              </div>
+              
+              <!-- Custom Pagination Dots -->
+              <div class="swiper-pagination absolute bottom-2 left-1/2 transform -translate-x-1/2 flex gap-2"></div>
+            </div>
+          </div>
+          
+          <!-- Latest Stories -->
+          <div>
+            <h2 class="text-2xl font-bold mb-4">Latest Stories</h2>
+            <ul class="space-y-4">
+              <li>
+                <a href="#" class="text-sm text-red-600 uppercase">Lifestyle</a>
+                <h2 class="text-lg font-semibold"><a href="single-post.html" class="hover:text-red-600">Fusce pellentesque suscipit.</a></h2>
+                <ul class="flex gap-4 text-gray-500 text-sm">
+                  <li>2 days ago</li>
+                  <li><a href="#">0 comments</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#" class="text-sm text-red-600 uppercase">Food</a>
+                <h2 class="text-lg font-semibold"><a href="single-post.html" class="hover:text-red-600">Integer vitae libero ac risus egestas placerat.</a></h2>
+                <ul class="flex gap-4 text-gray-500 text-sm">
+                  <li>2 days ago</li>
+                  <li><a href="#">3 comments</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Categories -->
+          <div>
+            <h2 class="text-2xl font-bold mb-4">Categories</h2>
+            <ul class="space-y-2">
+              <li><a href="#" class="flex justify-between hover:underline">Travel <span>24</span></a></li>
+              <li><a href="#" class="flex justify-between hover:underline">Lifestyle <span>16</span></a></li>
+              <li><a href="#" class="flex justify-between hover:underline">Food <span>8</span></a></li>
+            </ul>
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Instagram Section -->
+<section class="py-10 border-t">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-bold">Our Latest Instagram Posts</h1>
+      <a href="#" class="text-[#999] hover:text-red-500">@mittetheme</a>
+    </div>
+
+    <!-- Instagram Images -->
+    <ul class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 mb-8">
+      <li>
+        <a href="#"><img src="assets/images/pic1.jpg" alt="" class="w-full h-40 object-cover rounded shadow hover:opacity-80 transition"></a>
+      </li>
+      <li>
+        <a href="#"><img src="assets/images/pic2.jpg" alt="" class="w-full h-40 object-cover rounded shadow hover:opacity-80 transition"></a>
+      </li>
+      <li>
+        <a href="#"><img src="assets/images/pic3.jpg" alt="" class="w-full h-40 object-cover rounded shadow hover:opacity-80 transition"></a>
+      </li>
+      <li>
+        <a href="#"><img src="assets/images/pic4.jpg" alt="" class="w-full h-40 object-cover rounded shadow hover:opacity-80 transition"></a>
+      </li>
+      <li>
+        <a href="#"><img src="assets/images/pic5.jpg" alt="" class="w-full h-40 object-cover rounded shadow hover:opacity-80 transition"></a>
+      </li>
+    </ul>
+
+    <!-- Follow Us Button -->
+    <div class="text-center">
+      <a href="#" class="inline-block px-6 py-3 bg-white text-red-500 font-medium rounded hover:bg-red-500 hover:text-white border-2 transition">Follow Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-10 text-gray-500 text-center">
+  <div class="max-w-7xl mx-auto px-4">
+    <h1 class="text-2xl font-bold mb-2">Mitte</h1>
+    <p class="text-gray-400 mb-4">© Copyright 2019 - All rights reserved.</p>
+    <ul class="flex justify-center space-x-4 text-xl">
+      <li><a href="#" class="hover:text-blue-400"><i class="fa-brands fa-twitter"></i></a></li>
+      <li><a href="#" class="hover:text-blue-600"><i class="fa-brands fa-linkedin"></i></a></li>
+      <li><a href="#" class="hover:text-blue-500"><i class="fa-brands fa-facebook"></i></a></li>
+      <li><a href="#" class="hover:text-pink-500"><i class="fa-brands fa-instagram"></i></a></li>
+    </ul>
+  </div>
+</footer>
+
+
+
+
+
+<!-- SwiperJS (CDN) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  //Featured Carousel
+  const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+      renderBullet: function (index, className) {
+        return '<span class="' + className + ' w-3 h-3 rounded-full block bg-gray-400"></span>';
+      },
+    },
+    on: {
+      slideChange: function () {
+        document.querySelectorAll(".swiper-pagination span").forEach(dot => {
+          dot.classList.remove("bg-blue-600");
+          dot.classList.add("bg-gray-400");
+        });
+        const active = document.querySelector(".swiper-pagination .swiper-pagination-bullet-active");
+        if (active) {
+          active.classList.remove("bg-gray-400");
+          active.classList.add("bg-blue-600");
+        }
+      }
+    }
+  });
+
+  // Pause autoplay on hover
+  const swiperEl = document.querySelector('.mySwiper');
+  swiperEl.addEventListener('mouseenter', () => swiper.autoplay.stop());
+  swiperEl.addEventListener('mouseleave', () => swiper.autoplay.start());
+
+  // Set initial active dot color
+  document.addEventListener("DOMContentLoaded", () => {
+    const active = document.querySelector(".swiper-pagination .swiper-pagination-bullet-active");
+    if (active) {
+      active.classList.remove("bg-gray-400");
+      active.classList.add("bg-blue-600");
+    }
+  });
+</script>
+
+</body>
+</html>
+<!--  opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 text-white div under first img-->
+             <!-- container w-full px-4 mx-auto sm:max-w-[540px] md:max-w-[720px] lg:max-w-[960px] for the first div in this section -->
+<!--"absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2" change the indicator to this to move it to bottom center  -->
+<!--"absolute top-3 right-3 flex gap-2"  -->
